@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/Client/">
+    <Project Path="ClientApi/ClientApi.csproj" Id="1ac8c268-c852-4a07-8810-cc5645d0fbd7" />
+  </Folder>
+  <Folder Name="/Server/">
+    <Project Path="Server/ServerApi.csproj" />
+  </Folder>
+  <Project Path="Application/Application.csproj" Id="9f47b2af-1fa6-4b74-b6bb-53cc6331031f" />
+  <Project Path="Client2/Client2.csproj" Id="79161b2d-733b-40b0-ad5b-8f67777eb35a" />
+  <Project Path="Domain/Domain.csproj" Id="19260192-7dfd-408d-9cbb-7953f6317388" />
+  <Project Path="Infrastructure/Infrastructure.csproj" Id="485f77e9-7207-47d5-a07f-d7de5e5fc25a" />
+</Solution>
